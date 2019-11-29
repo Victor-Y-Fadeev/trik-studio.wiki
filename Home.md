@@ -10,7 +10,7 @@
 - Реализовать возможность обновления прошивки контроллера прямо из среды
 - Добавить генератор RuC кода для LEGO EV3
 
-Полезная информация - [`QReal Wiki`](https://github.com/qreal/qreal/wiki).
+Полезная информация - [QReal Wiki](https://github.com/qreal/qreal/wiki).
 
 Основная ветка - [`iotik-v2-0`](https://github.com/Victor-Y-Fadeev/trik-studio). Разработка производится в [Qt Creator](https://www.qt.io/download-open-source), файл проекта [`./studio.pro`](https://github.com/Victor-Y-Fadeev/trik-studio/blob/iotik-v2-0/studio.pro).
 
